@@ -1,0 +1,37 @@
+[
+  {
+    "alert_id": "alert_001",
+    "timestamp": "2024-06-23T02:14:30Z",
+    "source_ip": "203.0.113.45",
+    "destination_user": "admin@company.com",
+    "alert_type": "failed_login_attempt",
+    "event_count": 47,
+    "time_window": "5m",
+    "description": "47 failed login attempts in 5 minutes from IP 203.0.113.45",
+    "source_hostname": "attacker-vps-01",
+    "target_service": "VPN"
+  },
+  {
+    "alert_id": "alert_002",
+    "timestamp": "2024-06-23T03:22:10Z",
+    "source_ip": "192.168.1.100",
+    "process_name": "powershell.exe",
+    "parent_process": "explorer.exe",
+    "command_line": "powershell -Command Get-ChildItem C:\\Users\\Admin\\Documents",
+    "alert_type": "suspicious_process_execution",
+    "endpoint_hostname": "WORKSTATION-42",
+    "description": "Suspicious PowerShell execution from non-standard parent process"
+  },
+  {
+    "alert_id": "alert_003",
+    "timestamp": "2024-06-23T04:05:55Z",
+    "source_user": "john.doe@company.com",
+    "accessed_resource": "S3://company-backups",
+    "access_method": "AWS SDK",
+    "bytes_exfiltrated": 0,
+    "alert_type": "unusual_cloud_access",
+    "description": "User accessed cloud storage at unusual time (4 AM)",
+    "user_role": "Developer",
+    "location": "192.168.50.200"
+  }
+]
